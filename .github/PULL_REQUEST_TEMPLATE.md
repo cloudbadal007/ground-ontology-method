@@ -5,7 +5,7 @@
 ## Type of change
 
 - [ ] Fix (quickstart code, data, or CI)
-- [ ] Method guide update
+- [ ] Method guide update (`GROUND.md`, `guide/`, or `templates/`)
 - [ ] New worked example
 - [ ] Template
 - [ ] Docs / README

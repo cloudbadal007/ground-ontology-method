@@ -5,10 +5,9 @@ kinds of material, and they're licensed and reviewed differently.
 
 ## What you can contribute
 
-- **Corrections to the method** — a step description, a definition of done,
-  or a role mapping in the method guide (currently the companion Medium
-  article; see [README.md](README.md)) that doesn't match your own
-  experience applying it.
+- **Corrections to the method** — a step description, a definition of
+  done, or a role mapping in [GROUND.md](GROUND.md) that doesn't match your
+  own experience applying it.
 - **Fixes to the quickstart** — a bug in
   [`example/kestrel-claims/quickstart`](example/kestrel-claims/quickstart),
   a dependency that needs bumping, or a clearer comment.
@@ -44,9 +43,9 @@ kinds of material, and they're licensed and reviewed differently.
    output, an `expected_output.txt`, and a test that checks the two match —
    the same pattern as `test_quickstart.py`. CI should be able to run it with
    no external services or network access.
-5. **For changes to the method guide**, keep the structure (purpose /
-   inputs / outputs / owner / definition of done per step) so it stays a
-   usable reference rather than a narrative.
+5. **For changes to `GROUND.md`**, keep the structure (purpose / produces /
+   led by / done when per step) so it stays a usable reference rather than
+   a narrative. Save stories, examples, and pitfalls for `guide/` instead.
 
 ## License of contributions
 

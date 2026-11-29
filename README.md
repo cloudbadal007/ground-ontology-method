@@ -27,10 +27,12 @@ Most ontology engineering methods stop once the ontology is published.
 **Evolve:** when a policy changes, it goes back to **G** and flows through every step in order.
 
 The full reference for the method — what each step produces, who owns it,
-and when to use (or skip) GROUND entirely — is in the companion article,
-**"How to Build an Enterprise Ontology End to End: Introducing the GROUND
-Ontology Method"**: [ADD MEDIUM ARTICLE LINK]. This README gets you running
-the worked example in under a minute.
+the principles behind it, and when to use (or skip) GROUND entirely — is in
+**[GROUND.md](GROUND.md)**. The story behind it, with the worked example
+walked through step by step, is in the companion article: **"How to Build
+an Enterprise Ontology End to End: Introducing the GROUND Ontology
+Method"** — [ADD MEDIUM ARTICLE LINK]. This README gets you running the
+worked example in under a minute.
 
 ## Quickstart
 
@@ -75,9 +77,12 @@ and CI — see the badge above.
 ## Repository structure
 
 ```
-README.md                        this file
+README.md                        this file — the landing page
+GROUND.md                        the method on one page — the spec
 LICENSE                          MIT, covers all code
 LICENSE-DOCS.md                  CC BY 4.0, covers the method and written guide
+guide/                           one detailed chapter per step (added with each article)
+templates/                       reusable artifacts — decision register, rule catalogue, etc.
 docs/
   images/
     ground-method-flow.svg       the flow diagram at the top of this README
@@ -108,8 +113,9 @@ example/
 GROUND needs exactly one specialist role — the ontology engineer. Everyone
 else applies work they already know (user stories, migrations, boundary
 testing, service contracts) to meaning instead of to a database schema. Full
-detail, definitions of done, and the two entry paths (from scratch, or from
-a legacy system) are in the companion article: [ADD MEDIUM ARTICLE LINK].
+detail, definitions of done, the two entry paths (from scratch, or from a
+legacy system), and the eight principles behind the method are in
+**[GROUND.md](GROUND.md)**.
 
 ## The article series
 
@@ -157,8 +163,9 @@ If you use GROUND in a paper, course, or internal playbook, see
 
 ## License
 
-- **Method and written guide** (this README and the article series):
-  [CC BY 4.0](LICENSE-DOCS.md) — use it, adapt it, teach it, with credit.
+- **Method and written guide** ([GROUND.md](GROUND.md), this README, and the
+  article series): [CC BY 4.0](LICENSE-DOCS.md) — use it, adapt it, teach
+  it, with credit.
 - **Code** (everything under `example/`, plus CI configuration):
   [MIT](LICENSE).
 

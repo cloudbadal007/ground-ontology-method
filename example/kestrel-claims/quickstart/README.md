@@ -21,9 +21,9 @@ G (Gather the questions) isn't a file here — it's the two rules described in
 the comments of `shapes.ttl`, each citing a (fictional) policy source, and
 the competency question hard-coded as `CQ1` in `run_ground.py`. In a real
 project it would be a decision register and rule catalogue written before
-any of these files existed. See the companion article — [ADD MEDIUM ARTICLE
-LINK] — for the full step-by-step reference, including what `G` and `Evolve`
-look like in practice.
+any of these files existed. See [GROUND.md](../../../GROUND.md) for the full
+step-by-step reference, including what `G` and `Evolve` look like in
+practice.
 
 ## Run it
 

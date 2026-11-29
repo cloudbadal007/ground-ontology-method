@@ -11,6 +11,7 @@ A clear description of the bug.
 
 **Where**
 - [ ] `example/kestrel-claims/quickstart`
+- [ ] `GROUND.md`
 - [ ] `README.md`
 - [ ] Other (describe below)
 

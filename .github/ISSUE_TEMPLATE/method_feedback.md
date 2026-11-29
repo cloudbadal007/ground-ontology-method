@@ -1,6 +1,6 @@
 ---
 name: Method feedback
-about: A step, definition, or role mapping in the method guide doesn't match your experience
+about: A step, definition, or role mapping in GROUND.md doesn't match your experience
 title: "[METHOD] "
 labels: method
 assignees: ""
