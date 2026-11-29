@@ -1,10 +1,12 @@
 # License for the method guide and written content
 
 The GROUND Ontology Method itself, and the written guide to it — including
-[GROUND.md](GROUND.md), the prose in [README.md](README.md), the Medium
-article series, and any chapters or templates in `guide/` and `templates/`
-— is licensed under the **Creative Commons Attribution 4.0 International
-License (CC BY 4.0)**.
+[GROUND.md](GROUND.md), the prose in [README.md](README.md), and any
+chapters or templates in `guide/` and `templates/` — is licensed under the
+**Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
+
+This does not cover the Medium article series, which carries its own,
+separate copyright.
 
 You are free to:
 

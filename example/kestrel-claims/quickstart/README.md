@@ -27,7 +27,7 @@ practice.
 
 ## Run it
 
-```powershell
+```bash
 pip install -r requirements.txt
 python run_ground.py
 ```
@@ -42,7 +42,7 @@ C-1003: BLOCK - The policy was not in force on the service date.
 
 Then run the check that CI runs:
 
-```powershell
+```bash
 python test_quickstart.py
 ```
 

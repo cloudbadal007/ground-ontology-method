@@ -39,7 +39,7 @@ worked example in under a minute.
 The example is **Kestrel Mutual**, a fictional insurer with a legacy claims
 database, deciding whether three pending claims can be auto-approved.
 
-```powershell
+```bash
 git clone https://github.com/cloudbadal007/ground-ontology-method.git
 cd ground-ontology-method/example/kestrel-claims/quickstart
 pip install -r requirements.txt
@@ -137,7 +137,7 @@ title below links out once that part is published.
 
 Related reading:
 
-- [Building Your First Ontology: A Hands-On Tutorial](https://medium.com/@cloudpankaj/building-your-first-ontology-a-hands-on-tutorial) — where this series started
+- Building Your First Ontology: A Hands-On Tutorial — [ADD MEDIUM ARTICLE LINK] — where this series started
 - [Ontology, Knowledge Graph or Semantic Layer? None of Them Stops Your AI Agent Acting on Bad Data](https://medium.com/@cloudpankaj/ontology-knowledge-graph-or-semantic-layer-none-of-them-stops-your-ai-agent-acting-on-bad-data-3a437c15fa64)
 - [Building Your First SHACL Shape for AI Agents: A Hands-On Tutorial](https://medium.com/@cloudpankaj/building-your-first-shacl-shape-for-ai-agents-a-hands-on-tutorial-bd7eac112746)
 - [Treat Your SHACL Shapes Like Code: Tests That Must Always Fail](https://medium.com/@cloudpankaj/treat-your-shacl-shapes-like-code-tests-that-must-always-fail-1d38963c4e02)
@@ -163,11 +163,13 @@ If you use GROUND in a paper, course, or internal playbook, see
 
 ## License
 
-- **Method and written guide** ([GROUND.md](GROUND.md), this README, and the
-  article series): [CC BY 4.0](LICENSE-DOCS.md) — use it, adapt it, teach
-  it, with credit.
+- **Method and written guide** ([GROUND.md](GROUND.md), this README, and
+  anything in `guide/` or `templates/`): [CC BY 4.0](LICENSE-DOCS.md) — use
+  it, adapt it, teach it, with credit.
 - **Code** (everything under `example/`, plus CI configuration):
   [MIT](LICENSE).
+- **The Medium article series** is not covered by either license above and
+  carries its own copyright.
 
 ## Author
 

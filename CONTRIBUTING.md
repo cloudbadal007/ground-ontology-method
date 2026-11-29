@@ -29,7 +29,7 @@ kinds of material, and they're licensed and reviewed differently.
    publish under this repo's licenses (see below).
 3. **Run the checks locally** before pushing:
 
-   ```powershell
+   ```bash
    cd example/kestrel-claims/quickstart
    pip install -r requirements.txt
    python run_ground.py

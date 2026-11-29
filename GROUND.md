@@ -157,7 +157,7 @@ integration, rule enforcement, testing, and agent governance.
 | Method | Focus | Where GROUND differs |
 |---|---|---|
 | [Ontology Development 101](https://protege.stanford.edu/publications/ontology_development/ontology101-noy-mcguinness.html) | Classic step-by-step guide to building an ontology | GROUND treats this as step R, one of six, and connects it to live data and rule enforcement |
-| METHONTOLOGY / NeOn | Lifecycle and reuse of existing ontologies | GROUND adds legacy-system mining as a first-class entry path |
+| METHONTOLOGY / NeOn | Lifecycle and reuse of existing ontologies | GROUND makes legacy-system conversion the main enterprise path and carries it through to rule enforcement and agent checks |
 | eXtreme Design / [SAMOD](https://essepuntato.it/samod/) | Agile, test-driven ontology design | GROUND extends testing (step N) to the SHACL rule layer, not just the schema |
 | LOT (Linked Open Terms) | Requirements through publication and maintenance | GROUND's Evolve loop plays a similar role, extended to include agent-facing enforcement |
 
