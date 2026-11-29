@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 640" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>The GROUND Ontology Method</title>
+  <desc>
+    Two entry paths, "from scratch" and "from a legacy system", both lead into step G.
+    The six steps run in order: G Gather the questions, R Represent the meaning,
+    O Onboard the data, U Uphold the rules, N Negative tests, D Defend the action.
+    R and O together form the knowledge graph. D produces an Allow, Escalate, or Block
+    decision. When a policy changes, Evolve carries the change back through G, R, O, U
+    and N before it reaches D again.
+  </desc>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#55606B"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="1178" height="638" rx="18" fill="#FFFFFF" stroke="#E3E6EA" stroke-width="1"/>
+
+  <text x="590" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#12284B">
+    The GROUND Ontology Method — one decision, six steps
+  </text>
+
+  <!-- entry pills -->
+  <rect x="20" y="56" width="190" height="42" rx="21" fill="#FFFFFF" stroke="#8A8F98" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="115" y="82" text-anchor="middle" font-size="12.5" fill="#444">From scratch</text>
+
+  <rect x="20" y="112" width="190" height="42" rx="21" fill="#FFFFFF" stroke="#8A8F98" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="115" y="138" text-anchor="middle" font-size="12.5" fill="#444">From a legacy system</text>
+
+  <path d="M115,98 L130,175" fill="none" stroke="#8A8F98" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M115,154 L130,175" fill="none" stroke="#8A8F98" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- six step boxes: G R O U N D -->
+  <!-- G -->
+  <rect x="50" y="180" width="160" height="90" rx="12" fill="#EAF1FB" stroke="#2457A6" stroke-width="1.5"/>
+  <text x="130" y="218" text-anchor="middle" font-size="20" font-weight="700" fill="#12284B">G</text>
+  <text x="130" y="240" text-anchor="middle" font-size="12" fill="#12284B">Gather the</text>
+  <text x="130" y="255" text-anchor="middle" font-size="12" fill="#12284B">questions</text>
+  <text x="130" y="288" text-anchor="middle" font-size="11.5" fill="#5B6472">Business analyst</text>
+
+  <!-- R -->
+  <rect x="228" y="180" width="160" height="90" rx="12" fill="#EAF1FB" stroke="#2457A6" stroke-width="1.5"/>
+  <text x="308" y="218" text-anchor="middle" font-size="20" font-weight="700" fill="#12284B">R</text>
+  <text x="308" y="240" text-anchor="middle" font-size="12" fill="#12284B">Represent the</text>
+  <text x="308" y="255" text-anchor="middle" font-size="12" fill="#12284B">meaning</text>
+  <text x="308" y="288" text-anchor="middle" font-size="11.5" fill="#5B6472">Ontology engineer</text>
+
+  <!-- O -->
+  <rect x="406" y="180" width="160" height="90" rx="12" fill="#EAF1FB" stroke="#2457A6" stroke-width="1.5"/>
+  <text x="486" y="218" text-anchor="middle" font-size="20" font-weight="700" fill="#12284B">O</text>
+  <text x="486" y="240" text-anchor="middle" font-size="12" fill="#12284B">Onboard the</text>
+  <text x="486" y="255" text-anchor="middle" font-size="12" fill="#12284B">data</text>
+  <text x="486" y="288" text-anchor="middle" font-size="11.5" fill="#5B6472">Data engineer</text>
+
+  <!-- U -->
+  <rect x="584" y="180" width="160" height="90" rx="12" fill="#EAF1FB" stroke="#2457A6" stroke-width="1.5"/>
+  <text x="664" y="218" text-anchor="middle" font-size="20" font-weight="700" fill="#12284B">U</text>
+  <text x="664" y="240" text-anchor="middle" font-size="12" fill="#12284B">Uphold the</text>
+  <text x="664" y="255" text-anchor="middle" font-size="12" fill="#12284B">rules</text>
+  <text x="664" y="288" text-anchor="middle" font-size="11.5" fill="#5B6472">Ontology engineer</text>
+
+  <!-- N -->
+  <rect x="762" y="180" width="160" height="90" rx="12" fill="#EAF1FB" stroke="#2457A6" stroke-width="1.5"/>
+  <text x="842" y="218" text-anchor="middle" font-size="20" font-weight="700" fill="#12284B">N</text>
+  <text x="842" y="240" text-anchor="middle" font-size="12" fill="#12284B">Negative</text>
+  <text x="842" y="255" text-anchor="middle" font-size="12" fill="#12284B">tests</text>
+  <text x="842" y="288" text-anchor="middle" font-size="11.5" fill="#5B6472">Tester</text>
+
+  <!-- D -->
+  <rect x="940" y="180" width="160" height="90" rx="12" fill="#EAF1FB" stroke="#2457A6" stroke-width="1.5"/>
+  <text x="1020" y="218" text-anchor="middle" font-size="20" font-weight="700" fill="#12284B">D</text>
+  <text x="1020" y="240" text-anchor="middle" font-size="12" fill="#12284B">Defend the</text>
+  <text x="1020" y="255" text-anchor="middle" font-size="12" fill="#12284B">action</text>
+  <text x="1020" y="288" text-anchor="middle" font-size="11.5" fill="#5B6472">Developer</text>
+
+  <!-- arrows between steps -->
+  <path d="M210,225 L228,225" stroke="#55606B" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <path d="M388,225 L406,225" stroke="#55606B" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <path d="M566,225 L584,225" stroke="#55606B" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <path d="M744,225 L762,225" stroke="#55606B" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <path d="M922,225 L940,225" stroke="#55606B" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- knowledge graph bracket under R + O -->
+  <path d="M228,310 L228,318 L566,318 L566,310" fill="none" stroke="#8A8F98" stroke-width="1.3"/>
+  <text x="397" y="336" text-anchor="middle" font-size="12" font-style="italic" fill="#5B6472">
+    Knowledge graph = Ontology (R) + Data (O)
+  </text>
+
+  <!-- D fans out to Allow / Escalate / Block -->
+  <path d="M1020,270 L1020,392" fill="none" stroke="#55606B" stroke-width="1.8"/>
+  <path d="M415,392 L1020,392" fill="none" stroke="#55606B" stroke-width="1.8"/>
+  <path d="M415,392 L415,420" fill="none" stroke="#55606B" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <path d="M590,392 L590,420" fill="none" stroke="#55606B" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <path d="M765,392 L765,420" fill="none" stroke="#55606B" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <rect x="340" y="422" width="150" height="42" rx="21" fill="#E6F7EC" stroke="#2F9E44" stroke-width="1.5"/>
+  <text x="415" y="448" text-anchor="middle" font-size="13" font-weight="600" fill="#1B4332">ALLOW</text>
+
+  <rect x="515" y="422" width="150" height="42" rx="21" fill="#FFF4DB" stroke="#C98A00" stroke-width="1.5"/>
+  <text x="590" y="448" text-anchor="middle" font-size="13" font-weight="600" fill="#5C4300">ESCALATE</text>
+
+  <rect x="690" y="422" width="150" height="42" rx="21" fill="#FDEBEC" stroke="#D1434B" stroke-width="1.5"/>
+  <text x="765" y="448" text-anchor="middle" font-size="13" font-weight="600" fill="#6B1A1F">BLOCK</text>
+
+  <text x="590" y="482" text-anchor="middle" font-size="12" fill="#5B6472">
+    every decision logged with the exact rules version that produced it
+  </text>
+
+  <!-- Evolve: D back to G -->
+  <path d="M940,210 L940,560 L130,560 L130,271" fill="none" stroke="#8A8F98" stroke-width="1.6" stroke-dasharray="6,5" marker-end="url(#arrow)"/>
+  <rect x="320" y="568" width="540" height="30" rx="8" fill="#FFFFFF"/>
+  <text x="590" y="589" text-anchor="middle" font-size="12.5" font-style="italic" fill="#5B6472">
+    Evolve — a policy change goes back through G, R, O, U, N before it reaches D again
+  </text>
+</svg>

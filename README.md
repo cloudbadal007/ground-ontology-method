@@ -13,15 +13,18 @@ need a clear answer to "who does what?" at every step.
 Most ontology engineering methods stop once the ontology is published.
 **GROUND ends when the agent acts.**
 
-```
-G — Gather the questions     what must the agent know, and who decided the rule?
-R — Represent the meaning    the ontology: classes, relationships, definitions
-O — Onboard the data         map legacy tables into the ontology's terms
-U — Uphold the rules         business rules as machine-checkable SHACL shapes
-N — Negative tests           prove every rule catches the bad data it was written for
-D — Defend the action        check the facts before the agent acts; log the decision
-                              → Evolve: a policy change goes back to G
-```
+![The GROUND Ontology Method: two entry paths lead into G; the six steps G, R, O, U, N, D run in order; R and O together form the knowledge graph; D produces an Allow, Escalate, or Block decision; Evolve carries a policy change back through G, R, O, U and N before it reaches D again.](docs/images/ground-method-flow.svg)
+
+| Step | What it does |
+|---|---|
+| **G** — Gather the questions | what must the agent know, and who decided the rule? |
+| **R** — Represent the meaning | the ontology: classes, relationships, definitions |
+| **O** — Onboard the data | map legacy tables into the ontology's terms |
+| **U** — Uphold the rules | business rules as machine-checkable SHACL shapes |
+| **N** — Negative tests | prove every rule catches the bad data it was written for |
+| **D** — Defend the action | check the facts before the agent acts; log the decision |
+
+**Evolve:** when a policy changes, it goes back to **G** and flows through every step in order.
 
 The full reference for the method — what each step produces, who owns it,
 and when to use (or skip) GROUND entirely — is in the companion article,
@@ -75,6 +78,9 @@ and CI — see the badge above.
 README.md                        this file
 LICENSE                          MIT, covers all code
 LICENSE-DOCS.md                  CC BY 4.0, covers the method and written guide
+docs/
+  images/
+    ground-method-flow.svg       the flow diagram at the top of this README
 example/
   kestrel-claims/
     quickstart/
