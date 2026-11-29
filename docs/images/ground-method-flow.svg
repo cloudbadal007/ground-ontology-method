@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 640" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" font-family="Segoe UI, Helvetica, Arial, sans-serif">
   <title>The GROUND Ontology Method</title>
   <desc>
-    Two entry paths, "from scratch" and "from a legacy system", both lead into step G.
-    The six steps run in order: G Gather the questions, R Represent the meaning,
-    O Onboard the data, U Uphold the rules, N Negative tests, D Defend the action.
-    R and O together form the knowledge graph. D produces an Allow, Escalate, or Block
-    decision. When a policy changes, Evolve carries the change back through G, R, O, U
-    and N before it reaches D again.
+    Two entry paths, "from scratch" and "from a legacy system", sit side by
+    side and both lead into step G. The six steps run in order: G Gather the
+    questions, R Represent the meaning, O Onboard the data, U Uphold the
+    rules, N Negative tests, D Defend the action. R and O together form the
+    knowledge graph. D produces an Allow, Escalate, or Block decision. When a
+    policy changes, Evolve carries the change out of D's right edge, around
+    the outside of the diagram, and back into G's left edge.
   </desc>
 
   <defs>
@@ -15,21 +16,21 @@
     </marker>
   </defs>
 
-  <rect x="1" y="1" width="1178" height="638" rx="18" fill="#FFFFFF" stroke="#E3E6EA" stroke-width="1"/>
+  <rect x="1" y="1" width="1198" height="718" rx="18" fill="#FFFFFF" stroke="#E3E6EA" stroke-width="1"/>
 
-  <text x="590" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#12284B">
+  <text x="600" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#12284B">
     The GROUND Ontology Method — one decision, six steps
   </text>
 
-  <!-- entry pills -->
-  <rect x="20" y="56" width="190" height="42" rx="21" fill="#FFFFFF" stroke="#8A8F98" stroke-width="1.5" stroke-dasharray="5,4"/>
-  <text x="115" y="82" text-anchor="middle" font-size="12.5" fill="#444">From scratch</text>
+  <!-- entry pills, side by side -->
+  <rect x="20" y="70" width="170" height="44" rx="22" fill="#FFFFFF" stroke="#8A8F98" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="105" y="97" text-anchor="middle" font-size="12.5" fill="#444">From scratch</text>
 
-  <rect x="20" y="112" width="190" height="42" rx="21" fill="#FFFFFF" stroke="#8A8F98" stroke-width="1.5" stroke-dasharray="5,4"/>
-  <text x="115" y="138" text-anchor="middle" font-size="12.5" fill="#444">From a legacy system</text>
+  <rect x="210" y="70" width="200" height="44" rx="22" fill="#FFFFFF" stroke="#8A8F98" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="310" y="97" text-anchor="middle" font-size="12.5" fill="#444">From a legacy system</text>
 
-  <path d="M115,98 L130,175" fill="none" stroke="#8A8F98" stroke-width="1.5" marker-end="url(#arrow)"/>
-  <path d="M115,154 L130,175" fill="none" stroke="#8A8F98" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M105,114 L130,180" fill="none" stroke="#8A8F98" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M310,114 L130,180" fill="none" stroke="#8A8F98" stroke-width="1.5" marker-end="url(#arrow)"/>
 
   <!-- six step boxes: G R O U N D -->
   <!-- G -->
@@ -87,30 +88,29 @@
     Knowledge graph = Ontology (R) + Data (O)
   </text>
 
-  <!-- D fans out to Allow / Escalate / Block -->
-  <path d="M1020,270 L1020,392" fill="none" stroke="#55606B" stroke-width="1.8"/>
-  <path d="M415,392 L1020,392" fill="none" stroke="#55606B" stroke-width="1.8"/>
-  <path d="M415,392 L415,420" fill="none" stroke="#55606B" stroke-width="1.8" marker-end="url(#arrow)"/>
-  <path d="M590,392 L590,420" fill="none" stroke="#55606B" stroke-width="1.8" marker-end="url(#arrow)"/>
-  <path d="M765,392 L765,420" fill="none" stroke="#55606B" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <!-- D's outcome: exits the box's upper-right edge, buses left, drops into the three pills -->
+  <path d="M1100,205 L1140,205 L1140,420 L415,420" fill="none" stroke="#55606B" stroke-width="1.8"/>
+  <path d="M415,420 L415,440" fill="none" stroke="#55606B" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <path d="M590,420 L590,440" fill="none" stroke="#55606B" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <path d="M765,420 L765,440" fill="none" stroke="#55606B" stroke-width="1.8" marker-end="url(#arrow)"/>
 
-  <rect x="340" y="422" width="150" height="42" rx="21" fill="#E6F7EC" stroke="#2F9E44" stroke-width="1.5"/>
-  <text x="415" y="448" text-anchor="middle" font-size="13" font-weight="600" fill="#1B4332">ALLOW</text>
+  <rect x="340" y="440" width="150" height="42" rx="21" fill="#E6F7EC" stroke="#2F9E44" stroke-width="1.5"/>
+  <text x="415" y="466" text-anchor="middle" font-size="13" font-weight="600" fill="#1B4332">ALLOW</text>
 
-  <rect x="515" y="422" width="150" height="42" rx="21" fill="#FFF4DB" stroke="#C98A00" stroke-width="1.5"/>
-  <text x="590" y="448" text-anchor="middle" font-size="13" font-weight="600" fill="#5C4300">ESCALATE</text>
+  <rect x="515" y="440" width="150" height="42" rx="21" fill="#FFF4DB" stroke="#C98A00" stroke-width="1.5"/>
+  <text x="590" y="466" text-anchor="middle" font-size="13" font-weight="600" fill="#5C4300">ESCALATE</text>
 
-  <rect x="690" y="422" width="150" height="42" rx="21" fill="#FDEBEC" stroke="#D1434B" stroke-width="1.5"/>
-  <text x="765" y="448" text-anchor="middle" font-size="13" font-weight="600" fill="#6B1A1F">BLOCK</text>
+  <rect x="690" y="440" width="150" height="42" rx="21" fill="#FDEBEC" stroke="#D1434B" stroke-width="1.5"/>
+  <text x="765" y="466" text-anchor="middle" font-size="13" font-weight="600" fill="#6B1A1F">BLOCK</text>
 
-  <text x="590" y="482" text-anchor="middle" font-size="12" fill="#5B6472">
+  <text x="590" y="500" text-anchor="middle" font-size="12" fill="#5B6472">
     every decision logged with the exact rules version that produced it
   </text>
 
-  <!-- Evolve: D back to G -->
-  <path d="M940,210 L940,560 L130,560 L130,271" fill="none" stroke="#8A8F98" stroke-width="1.6" stroke-dasharray="6,5" marker-end="url(#arrow)"/>
-  <rect x="320" y="568" width="540" height="30" rx="8" fill="#FFFFFF"/>
-  <text x="590" y="589" text-anchor="middle" font-size="12.5" font-style="italic" fill="#5B6472">
+  <!-- Evolve: exits D's lower-right edge, loops around the outside, enters G's left edge -->
+  <path d="M1100,255 L1165,255 L1165,620 L20,620 L20,225 L50,225" fill="none" stroke="#8A8F98" stroke-width="1.6" stroke-dasharray="6,5" marker-end="url(#arrow)"/>
+  <rect x="330" y="630" width="540" height="30" rx="8" fill="#FFFFFF"/>
+  <text x="600" y="651" text-anchor="middle" font-size="12.5" font-style="italic" fill="#5B6472">
     Evolve — a policy change goes back through G, R, O, U, N before it reaches D again
   </text>
 </svg>
