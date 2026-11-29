@@ -137,7 +137,7 @@ title below links out once that part is published.
 
 Related reading:
 
-- Building Your First Ontology: A Hands-On Tutorial — [ADD MEDIUM ARTICLE LINK] — where this series started
+- [Building Your First Ontology: A Hands-On Tutorial](https://medium.com/@cloudpankaj/building-your-first-ontology-a-hands-on-tutorial-2cdd08bc2e02?sk=746bb9bf94aa66b5947afed2878ef17b) — where this series started
 - [Ontology, Knowledge Graph or Semantic Layer? None of Them Stops Your AI Agent Acting on Bad Data](https://medium.com/@cloudpankaj/ontology-knowledge-graph-or-semantic-layer-none-of-them-stops-your-ai-agent-acting-on-bad-data-3a437c15fa64)
 - [Building Your First SHACL Shape for AI Agents: A Hands-On Tutorial](https://medium.com/@cloudpankaj/building-your-first-shacl-shape-for-ai-agents-a-hands-on-tutorial-bd7eac112746)
 - [Treat Your SHACL Shapes Like Code: Tests That Must Always Fail](https://medium.com/@cloudpankaj/treat-your-shacl-shapes-like-code-tests-that-must-always-fail-1d38963c4e02)
