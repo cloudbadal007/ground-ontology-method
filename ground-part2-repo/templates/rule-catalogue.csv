@@ -1,0 +1,2 @@
+id,rule,decision,source,owner,on_breach,message,status
+RULE-01,,D-01,,,Block | Escalate | Log,,Agreed | Open | Deferred | Rejected

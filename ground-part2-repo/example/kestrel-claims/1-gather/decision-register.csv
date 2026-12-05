@@ -1,0 +1,3 @@
+id,decision,acting_on_it,owner,risk_if_wrong,status
+D-01,Can this claim be auto-approved without a person reviewing it?,Claims triage agent,Head of Claims Operations,High: money paid that should not be,In scope
+D-02,Which queue should a claim that cannot be auto-approved go to?,Claims triage agent,Head of Claims Operations,Medium: delay for the member,Next slice

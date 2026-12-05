@@ -1,0 +1,12 @@
+What the code tables say 'A' means:
+  STS_CD: Approved
+  CMPL_STS_CD: Appealed
+
+What the data says, split at the 2019-07-01 upgrade:
+  Created before upgrade: 5 claims with 'A', 5 paid, 0 with documents outstanding
+  Created after  upgrade: 6 claims with 'A', 0 paid, 6 with documents outstanding
+
+Claims from the quickstart:
+  C-1001 (created 2026-10-05): status 'A', outstanding: Itemised invoice
+  C-1002 (created 2026-10-17): status 'A', outstanding: Specialist report
+  C-1003 (created 2026-09-24): status 'A', outstanding: Itemised invoice

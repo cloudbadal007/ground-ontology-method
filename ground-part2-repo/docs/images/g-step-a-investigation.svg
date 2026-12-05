@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>How G found out what status code 'A' really means</title>
+  <desc>
+    A sequence diagram with five lifelines: Business analyst, Claims supervisor,
+    Developer, Complaints handler, and Legacy system. The business analyst asks
+    the same question - what does status A mean - to three people and gets
+    three different answers. The business analyst then queries the legacy
+    system's code tables, which explains why the complaints handler's answer
+    differs, then profiles the claims data split at the July 2019 upgrade date,
+    which shows claims marked A behave differently before and after that date.
+    The diagram ends with the owner's resolution: A means Approved before the
+    upgrade, Awaiting documents after it, and Appealed only ever in the
+    complaints system.
+  </desc>
+
+  <defs>
+    <marker id="arrow2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#55606B"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="778" rx="18" fill="#FFFFFF" stroke="#E3E6EA" stroke-width="1"/>
+
+  <text x="600" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#12284B">
+    How G found out what status code 'A' really means — Kestrel Mutual
+  </text>
+
+  <!-- participants -->
+  <rect x="35" y="55" width="150" height="46" rx="10" fill="#EAF1FB" stroke="#2457A6" stroke-width="1.5"/>
+  <text x="110" y="83" text-anchor="middle" font-size="13" font-weight="600" fill="#12284B">Business analyst</text>
+
+  <rect x="235" y="55" width="170" height="46" rx="10" fill="#EAF1FB" stroke="#2457A6" stroke-width="1.5"/>
+  <text x="320" y="83" text-anchor="middle" font-size="13" font-weight="600" fill="#12284B">Claims supervisor</text>
+
+  <rect x="455" y="55" width="150" height="46" rx="10" fill="#EAF1FB" stroke="#2457A6" stroke-width="1.5"/>
+  <text x="530" y="83" text-anchor="middle" font-size="13" font-weight="600" fill="#12284B">Developer</text>
+
+  <rect x="665" y="55" width="190" height="46" rx="10" fill="#EAF1FB" stroke="#2457A6" stroke-width="1.5"/>
+  <text x="760" y="83" text-anchor="middle" font-size="13" font-weight="600" fill="#12284B">Complaints handler</text>
+
+  <rect x="910" y="55" width="220" height="46" rx="10" fill="#EAF1FB" stroke="#2457A6" stroke-width="1.5"/>
+  <text x="1020" y="76" text-anchor="middle" font-size="13" font-weight="600" fill="#12284B">Legacy system</text>
+  <text x="1020" y="92" text-anchor="middle" font-size="10.5" fill="#5B6472">code tables + claims data</text>
+
+  <!-- lifelines -->
+  <line x1="110" y1="101" x2="110" y2="700" stroke="#C9CED6" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <line x1="320" y1="101" x2="320" y2="700" stroke="#C9CED6" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <line x1="530" y1="101" x2="530" y2="700" stroke="#C9CED6" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <line x1="760" y1="101" x2="760" y2="700" stroke="#C9CED6" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <line x1="1020" y1="101" x2="1020" y2="700" stroke="#C9CED6" stroke-width="1.2" stroke-dasharray="4,4"/>
+
+  <!-- 1: BA <-> Supervisor -->
+  <text x="215" y="132" text-anchor="middle" font-size="11.5" fill="#333">What does status A mean?</text>
+  <line x1="110" y1="140" x2="320" y2="140" stroke="#55606B" stroke-width="1.6" marker-end="url(#arrow2)"/>
+  <text x="215" y="160" text-anchor="middle" font-size="11.5" font-style="italic" fill="#333">"Approved"</text>
+  <line x1="320" y1="168" x2="110" y2="168" stroke="#55606B" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arrow2)"/>
+
+  <!-- 2: BA <-> Developer -->
+  <text x="320" y="198" text-anchor="middle" font-size="11.5" fill="#333">What does status A mean?</text>
+  <line x1="110" y1="206" x2="530" y2="206" stroke="#55606B" stroke-width="1.6" marker-end="url(#arrow2)"/>
+  <text x="320" y="226" text-anchor="middle" font-size="11.5" font-style="italic" fill="#333">"Depends on when the claim was created"</text>
+  <line x1="530" y1="234" x2="110" y2="234" stroke="#55606B" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arrow2)"/>
+
+  <!-- 3: BA <-> Complaints handler -->
+  <text x="435" y="264" text-anchor="middle" font-size="11.5" fill="#333">What does status A mean?</text>
+  <line x1="110" y1="272" x2="760" y2="272" stroke="#55606B" stroke-width="1.6" marker-end="url(#arrow2)"/>
+  <text x="435" y="292" text-anchor="middle" font-size="11.5" font-style="italic" fill="#333">"Appealed"</text>
+  <line x1="760" y1="300" x2="110" y2="300" stroke="#55606B" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arrow2)"/>
+
+  <!-- note 1: conflict -->
+  <rect x="60" y="316" width="1100" height="30" rx="8" fill="#FFF4DB" stroke="#C98A00" stroke-width="1.3"/>
+  <text x="610" y="336" text-anchor="middle" font-size="12.5" fill="#5C4300">Three people. Three answers for the same letter.</text>
+
+  <!-- 4: BA <-> Legacy system (code tables) -->
+  <text x="565" y="364" text-anchor="middle" font-size="11.5" fill="#333">Look up the code tables: STS_CD, CMPL_STS_CD</text>
+  <line x1="110" y1="372" x2="1020" y2="372" stroke="#55606B" stroke-width="1.6" marker-end="url(#arrow2)"/>
+  <text x="565" y="390" text-anchor="middle" font-size="11.5" font-style="italic" fill="#333">STS_CD (claims screens): 'A' → Approved</text>
+  <text x="565" y="404" text-anchor="middle" font-size="11.5" font-style="italic" fill="#333">CMPL_STS_CD (complaints report): 'A' → Appealed</text>
+  <line x1="1020" y1="412" x2="110" y2="412" stroke="#55606B" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arrow2)"/>
+
+  <!-- note 2: explains complaints handler -->
+  <rect x="60" y="428" width="1100" height="30" rx="8" fill="#F4F5F7" stroke="#8A8F98" stroke-width="1.3"/>
+  <text x="610" y="448" text-anchor="middle" font-size="12.5" fill="#444">Same letter, different system — explains the complaints handler.</text>
+
+  <!-- 5: BA <-> Legacy system (data profiling) -->
+  <text x="565" y="476" text-anchor="middle" font-size="11.5" fill="#333">Run profile_status.py — split claims marked 'A' at the 2019-07-01 upgrade</text>
+  <line x1="110" y1="484" x2="1020" y2="484" stroke="#55606B" stroke-width="1.6" marker-end="url(#arrow2)"/>
+  <text x="565" y="502" text-anchor="middle" font-size="11.5" font-style="italic" fill="#333">Before the upgrade: 5 claims, 5 paid, 0 with documents outstanding</text>
+  <text x="565" y="516" text-anchor="middle" font-size="11.5" font-style="italic" fill="#333">After the upgrade: 6 claims, 0 paid, 6 with documents outstanding</text>
+  <line x1="1020" y1="524" x2="110" y2="524" stroke="#55606B" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arrow2)"/>
+
+  <!-- resolution -->
+  <rect x="60" y="548" width="1100" height="96" rx="10" fill="#E6F7EC" stroke="#2F9E44" stroke-width="1.5"/>
+  <text x="610" y="572" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1B4332">Head of Claims Operations (owner of D-01) decides:</text>
+  <text x="610" y="592" text-anchor="middle" font-size="12" fill="#1B4332">'A' = Approved — claims created before 2019-07-01 (confirmed: all paid)</text>
+  <text x="610" y="610" text-anchor="middle" font-size="12" fill="#1B4332">'A' = Awaiting documents — claims created on or after 2019-07-01 (confirmed: none paid, all outstanding)</text>
+  <text x="610" y="628" text-anchor="middle" font-size="12" fill="#1B4332">"Appealed" is never inferred from the claims table — only read from the complaints system</text>
+
+  <!-- legend -->
+  <text x="600" y="700" text-anchor="middle" font-size="11.5" fill="#5B6472">
+    — solid arrow = question or lookup&#160;&#160;&#160;&#160; - - dashed arrow = answer
+  </text>
+</svg>

@@ -1,0 +1,11 @@
+term,definition,owner,source,legacy_names,notes
+Claim,A request to pay for a service provided to a member under a policy.,Head of Claims Operations,Claims Policy 1.1,CLM,
+Service date,The date the service was provided. Not the date the claim was received or created.,Head of Claims Operations,Claims Policy 1.4,CLM.SVC_DT,Created date (CLM.CRT_DT) is a different term.
+Policy in force,A policy whose start date is on or before a given date and whose end date is on or after it.,Head of Underwriting,Policy Terms 2.1,POL.EFF_DT / POL.END_DT,
+Claim status,Where a claim stands in its lifecycle. One of: Pending; Awaiting documents; Approved; Rejected.,Head of Claims Operations,Claims Policy 3.0,CLM.CLM_STS_CD,Legacy code 'A' maps to two statuses depending on created date. See below.
+Approved,A decision has been made to pay the claim.,Head of Claims Operations,Claims Policy 3.3,CLM_STS_CD = 'A' on claims created before 2019-07-01,Confirmed by payment records: all paid.
+Awaiting documents,The claim cannot be decided until every required document has arrived.,Head of Claims Operations,Claims Policy 3.1,CLM_STS_CD = 'A' on claims created on or after 2019-07-01,Code reused at the July 2019 upgrade. None paid; all have documents outstanding.
+Appealed,The member has formally challenged a decision on the claim.,Head of Complaints,Complaints Policy 1.2,CMPL_STS_CD = 'A' (complaints system only),Never inferred from CLM_STS_CD. Same letter; different system; different meaning.
+Required document,A document the claim type needs before it can be decided.,Head of Claims Operations,Claims Policy 3.1,DOC (RCVD_FL = 'Y' received / 'N' outstanding),
+Auto-approve limit,The highest claim amount that may be approved without a person reviewing it. Currently 1000.,Chief Risk Officer,Claims Policy 7.1,(not stored; lives in the agent's prompt today),Must move out of the prompt into a rule.
+Stated reason,A code explaining why a value is missing or invalid; chosen from a fixed list based on ISO 21090 null flavours (for example: not asked; asked but unknown; not applicable; invalid).,Data Governance Lead,Data Standards 4.0,(none: legacy uses empty fields),A blank field is never allowed to mean "fine".
