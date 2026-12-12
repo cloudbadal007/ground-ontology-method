@@ -1,11 +1,25 @@
 # Templates
 
-Reusable artifacts for a GROUND step — a competency question template, a
-rule catalogue, a decision register — that teams can copy into their own
-projects.
+Blank versions of the documents each GROUND step produces. Copy them into your project.
 
-This directory is empty for now. Templates are added alongside the
-[guide](../guide/) chapter that introduces them, starting with Part 2 (G —
-Gather the questions): the decision register, competency questions, business
-glossary, and rule catalogue templates a business analyst uses before
-anyone opens Protégé.
+## G — Gather the questions
+
+| Template | Purpose |
+|---|---|
+| [`decision-register.csv`](decision-register.csv) | Decisions in scope, owners and risk |
+| [`competency-questions.md`](competency-questions.md) | Questions the system must answer, with example answers and sources |
+| [`business-glossary.csv`](business-glossary.csv) | One definition, one owner, legacy names per term |
+| [`rule-catalogue.csv`](rule-catalogue.csv) | Rules in plain English, with source, owner and action on breach |
+
+A filled-in example for every template is in [`example/kestrel-claims/1-gather`](../example/kestrel-claims/1-gather/).
+
+### G is done when
+
+- [ ] Every in-scope decision has a named owner.
+- [ ] Every decision has competency questions, each with an example answer and a source.
+- [ ] Every term used in those questions is in the glossary, with one definition and one owner.
+- [ ] Every legacy code a question depends on has a confirmed meaning, or a recorded reason why not.
+- [ ] Every rule candidate cites a policy source and says what happens on breach.
+- [ ] Open items (missing data, missing owners) are listed, not hidden.
+
+More templates are added with each later step.

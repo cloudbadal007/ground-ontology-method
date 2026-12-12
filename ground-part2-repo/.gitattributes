@@ -1,8 +1,0 @@
-* text=auto eol=lf
-
-*.ttl text eol=lf
-*.py text eol=lf
-*.sql text eol=lf
-*.md text eol=lf
-*.yml text eol=lf
-*.txt text eol=lf

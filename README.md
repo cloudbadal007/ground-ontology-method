@@ -31,7 +31,7 @@ the principles behind it, and when to use (or skip) GROUND entirely — is in
 **[GROUND.md](GROUND.md)**. The story behind it, with the worked example
 walked through step by step, is in the companion article: **"How to Build
 an Enterprise Ontology End to End: Introducing the GROUND Ontology
-Method"** — [ADD MEDIUM ARTICLE LINK]. This README gets you running the
+Method"** — [read it on Medium](https://medium.com/@cloudpankaj/how-to-build-an-enterprise-ontology-end-to-end-introducing-the-ground-ontology-method-5e3b6bbff805?sk=c6cc4cbe685ee0fa24400149adf370e4) · [watch the video](https://youtu.be/s4q91RZLHBw). This README gets you running the
 worked example in under a minute.
 
 ## Quickstart
@@ -74,6 +74,26 @@ This exact run is checked on every push by
 [`test_quickstart.py`](example/kestrel-claims/quickstart/test_quickstart.py)
 and CI — see the badge above.
 
+## G — gather the questions
+
+Before any of that code existed, someone had to find out what the legacy
+claims table's status code actually meant. [`example/kestrel-claims/1-gather`](example/kestrel-claims/1-gather/)
+has the four documents a business analyst produces before anyone opens an
+ontology editor — decision register, competency questions, business
+glossary, rule catalogue — filled in for Kestrel, plus the investigation
+that resolved one ambiguous legacy code:
+
+```bash
+cd example/kestrel-claims/1-gather
+python profile_status.py
+```
+
+![A sequence diagram: the business analyst asks three people what status code A means and gets three different answers, then queries the legacy system's code tables and profiles the claims data, ending with the owner's resolution that A means Approved before the 2019 upgrade, Awaiting documents after it, and Appealed only in the complaints system.](docs/images/g-step-a-investigation.svg)
+
+This is checked on every push by
+[`test_profile.py`](example/kestrel-claims/1-gather/test_profile.py) and CI.
+Blank versions of all four documents are in [`templates/`](templates/).
+
 ## Repository structure
 
 ```
@@ -82,12 +102,23 @@ GROUND.md                        the method on one page — the spec
 LICENSE                          MIT, covers all code
 LICENSE-DOCS.md                  CC BY 4.0, covers the method and written guide
 guide/                           one detailed chapter per step (added with each article)
+  01-gather.md                  G — what it produces, who owns it, done-when
 templates/                       reusable artifacts — decision register, rule catalogue, etc.
 docs/
   images/
     ground-method-flow.svg       the flow diagram at the top of this README
+    g-step-a-investigation.svg   sequence diagram: resolving one legacy status code
 example/
   kestrel-claims/
+    1-gather/                   G — the four documents, filled in for Kestrel
+      decision-register.csv
+      competency-questions.md
+      business-glossary.csv
+      rule-catalogue.csv
+      legacy_extract.sql        a wider legacy extract, used to profile status code 'A'
+      profile_status.py         the investigation into what 'A' really means
+      test_profile.py           N — fails if the profiling output drifts from expected
+      expected_output.txt       the output test_profile.py checks against
     quickstart/
       legacy.sql                 the legacy database the method starts from
       ontology.ttl               R — the ontology (OWL/RDFS)
@@ -96,7 +127,7 @@ example/
       test_quickstart.py         N — fails if the output drifts from expected
       expected_output.txt        the output test_quickstart.py checks against
 .github/
-  workflows/ci.yml               runs the quickstart and its test on every push/PR
+  workflows/ci.yml               runs the quickstart and the gather example, and their tests, on every push/PR
 ```
 
 ## The six steps, briefly
@@ -122,8 +153,8 @@ legacy system), and the eight principles behind the method are in
 This repository is the companion code for a 12-part series on Medium. Each
 title below links out once that part is published.
 
-1. The GROUND Ontology Method end to end — [ADD MEDIUM ARTICLE LINK]
-2. G — Gather the questions
+1. [The GROUND Ontology Method end to end](https://medium.com/@cloudpankaj/how-to-build-an-enterprise-ontology-end-to-end-introducing-the-ground-ontology-method-5e3b6bbff805?sk=c6cc4cbe685ee0fa24400149adf370e4) · [video](https://youtu.be/s4q91RZLHBw)
+2. G — Gather the questions (chapter: [guide/01-gather.md](guide/01-gather.md), example: [1-gather](example/kestrel-claims/1-gather/))
 3. R — Represent the meaning
 4. O — Turning a legacy database into a knowledge graph
 5. U — Writing business rules your AI agent can't skip
