@@ -10,7 +10,8 @@ authors:
     given-names: Pankaj
 repository-code: "https://github.com/cloudbadal007/ground-ontology-method"
 license: "CC-BY-4.0"
-date-released: "2026-12-05"
+version: "0.2"
+date-released: "2026-12-14"
 keywords:
   - ontology
   - knowledge-graph
