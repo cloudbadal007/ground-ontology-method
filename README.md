@@ -165,7 +165,7 @@ title below links out once that part is published.
 
 1. [The GROUND Ontology Method end to end](https://medium.com/@cloudpankaj/how-to-build-an-enterprise-ontology-end-to-end-introducing-the-ground-ontology-method-5e3b6bbff805?sk=c6cc4cbe685ee0fa24400149adf370e4) · [video](https://youtu.be/s4q91RZLHBw)
 2. [G — Gather the questions](https://medium.com/@cloudpankaj/where-every-ontology-project-really-starts-the-questions-not-the-classes-ef838ae2eb13?sk=fa8475f10a6614fff6cdc92aa66afeb9) (chapter: [guide/01-gather.md](guide/01-gather.md), example: [1-gather](example/kestrel-claims/1-gather/))
-3. R — Represent the meaning (chapter: [guide/02-represent.md](guide/02-represent.md), example: [2-represent](example/kestrel-claims/2-represent/))
+3. [R — Represent the meaning](https://medium.com/@cloudpankaj/design-your-ontology-from-the-business-glossary-not-the-database-schema-889a6e81d8c7?sk=ecfdfd86f04af2d5a1ce374741d73d14) · [video](https://youtu.be/Tgn7LXLvW9k) (chapter: [guide/02-represent.md](guide/02-represent.md), example: [2-represent](example/kestrel-claims/2-represent/))
 4. O — Turning a legacy database into a knowledge graph
 5. U — Writing business rules your AI agent can't skip
 6. N — How to test an ontology and its rules
