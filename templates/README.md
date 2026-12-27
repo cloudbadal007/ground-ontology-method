@@ -22,4 +22,13 @@ A filled-in example for every template is in [`example/kestrel-claims/1-gather`]
 - [ ] Every rule candidate cites a policy source and says what happens on breach.
 - [ ] Open items (missing data, missing owners) are listed, not hidden.
 
+## R — Represent the meaning
+
+| Template | Purpose |
+|---|---|
+| [`design-decision.md`](design-decision.md) | One modelling choice, the options considered and how it was tested |
+| [`glossary-to-model.csv`](glossary-to-model.csv) | Where each glossary term lives: class, property, concept, rule, or out of scope |
+
+A filled-in example is in [`example/kestrel-claims/2-represent`](../example/kestrel-claims/2-represent/).
+
 More templates are added with each later step.

@@ -1,0 +1,12 @@
+ok      Claim                class                            kc:Claim
+ok      Service date         datatype property                kc:serviceDate
+noted   Policy in force      rule (U)                         Derived from kc:startDate and kc:endDate; checked by RULE-01
+ok      Claim status         concept scheme + status periods  kc:ClaimStatus
+ok      Approved             concept                          kc:Approved
+ok      Awaiting documents   concept                          kc:AwaitingDocuments
+noted   Appealed             out of scope                     Complaints system; not part of decision D-01
+ok      Required document    class                            kc:RequiredDocument
+noted   Auto-approve limit   rule parameter (U)               Lives in the rule for RULE-03; not in the ontology
+ok      Stated reason        concept scheme                   kc:StatedReason
+
+Every glossary term has a home.

@@ -54,3 +54,24 @@ jobs:
 
       - name: Check profiling output matches expected_output.txt
         run: python test_profile.py
+
+  represent:
+    name: Run the R (Represent) examples
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: example/kestrel-claims/2-represent
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check outputs match the expected files
+        run: python test_represent.py

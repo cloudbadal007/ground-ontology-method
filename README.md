@@ -103,6 +103,7 @@ LICENSE                          MIT, covers all code
 LICENSE-DOCS.md                  CC BY 4.0, covers the method and written guide
 guide/                           one detailed chapter per step (added with each article)
   01-gather.md                  G — what it produces, who owns it, done-when
+  02-represent.md               R — modelling from the glossary, design tests, done-when
 templates/                       reusable artifacts — decision register, rule catalogue, etc.
 docs/
   images/
@@ -119,6 +120,15 @@ example/
       profile_status.py         the investigation into what 'A' really means
       test_profile.py           N — fails if the profiling output drifts from expected
       expected_output.txt       the output test_profile.py checks against
+    2-represent/                R — the ontology, built from the glossary, not the schema
+      kestrel-core.ttl          classes and properties, defined in glossary words
+      kestrel-codes.ttl         code lists as SKOS: claim statuses and stated reasons
+      design-decisions.md       why each modelling choice was made
+      glossary-to-model.csv     where every glossary term lives in the model
+      compare_designs.py        three ways to model status, tested against one question
+      check_coverage.py         checks every glossary term has a home
+      test_represent.py         N — fails if either output drifts from expected
+      kestrel-model.png         the model diagram
     quickstart/
       legacy.sql                 the legacy database the method starts from
       ontology.ttl               R — the ontology (OWL/RDFS)
@@ -127,7 +137,7 @@ example/
       test_quickstart.py         N — fails if the output drifts from expected
       expected_output.txt        the output test_quickstart.py checks against
 .github/
-  workflows/ci.yml               runs the quickstart and the gather example, and their tests, on every push/PR
+  workflows/ci.yml               runs the quickstart, gather and represent examples, and their tests, on every push/PR
 ```
 
 ## The six steps, briefly
@@ -155,7 +165,7 @@ title below links out once that part is published.
 
 1. [The GROUND Ontology Method end to end](https://medium.com/@cloudpankaj/how-to-build-an-enterprise-ontology-end-to-end-introducing-the-ground-ontology-method-5e3b6bbff805?sk=c6cc4cbe685ee0fa24400149adf370e4) · [video](https://youtu.be/s4q91RZLHBw)
 2. [G — Gather the questions](https://medium.com/@cloudpankaj/where-every-ontology-project-really-starts-the-questions-not-the-classes-ef838ae2eb13?sk=fa8475f10a6614fff6cdc92aa66afeb9) (chapter: [guide/01-gather.md](guide/01-gather.md), example: [1-gather](example/kestrel-claims/1-gather/))
-3. R — Represent the meaning
+3. R — Represent the meaning (chapter: [guide/02-represent.md](guide/02-represent.md), example: [2-represent](example/kestrel-claims/2-represent/))
 4. O — Turning a legacy database into a knowledge graph
 5. U — Writing business rules your AI agent can't skip
 6. N — How to test an ontology and its rules

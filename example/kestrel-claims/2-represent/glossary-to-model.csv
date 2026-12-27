@@ -1,0 +1,11 @@
+glossary_term,modelled_as,iri_or_note
+Claim,class,kc:Claim
+Service date,datatype property,kc:serviceDate
+Policy in force,rule (U),Derived from kc:startDate and kc:endDate; checked by RULE-01
+Claim status,concept scheme + status periods,kc:ClaimStatus
+Approved,concept,kc:Approved
+Awaiting documents,concept,kc:AwaitingDocuments
+Appealed,out of scope,Complaints system; not part of decision D-01
+Required document,class,kc:RequiredDocument
+Auto-approve limit,rule parameter (U),Lives in the rule for RULE-03; not in the ontology
+Stated reason,concept scheme,kc:StatedReason

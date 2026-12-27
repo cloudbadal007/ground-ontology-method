@@ -1,0 +1,6 @@
+Question: which claims were awaiting documents on 2026-06-30?
+Correct answer: C-2101, C-2102
+
+Option A  status as a class   -> C-2102           WRONG
+Option B  status as a value   -> C-2102           WRONG
+Option C  status as a period  -> C-2101, C-2102   correct

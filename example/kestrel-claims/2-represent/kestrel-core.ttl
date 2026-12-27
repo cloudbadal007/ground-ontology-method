@@ -1,0 +1,98 @@
+@prefix kc:   <https://example.org/kestrel#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+# R - Represent the meaning. Kestrel Mutual (fictional) core ontology.
+# Every definition is copied from the business glossary agreed in G,
+# and every term traces back to a glossary entry, not to a table.
+
+<https://example.org/kestrel/ontology> a owl:Ontology ;
+    rdfs:label "Kestrel Mutual claims ontology (core)" ;
+    owl:versionInfo "0.1" .
+
+# ---------- What things are ----------
+
+kc:Claim a owl:Class ;
+    rdfs:label "Claim" ;
+    skos:definition "A request to pay for a service provided to a member under a policy." .
+
+kc:Policy a owl:Class ;
+    rdfs:label "Policy" ;
+    skos:definition "A contract that covers a member between a start date and an end date." .
+
+kc:Member a owl:Class ;
+    rdfs:label "Member" ;
+    skos:definition "A person covered by a Kestrel Mutual policy." .
+
+kc:RequiredDocument a owl:Class ;
+    rdfs:label "Required document" ;
+    skos:definition "A document the claim type needs before it can be decided." .
+
+# ---------- Status as a state over time, not as a type ----------
+
+kc:StatusPeriod a owl:Class ;
+    rdfs:label "Status period" ;
+    skos:definition "A span of time during which a claim held one status. It starts on a date and ends on a date, or is still open." .
+
+kc:hasStatusPeriod a owl:ObjectProperty ;
+    rdfs:domain kc:Claim ; rdfs:range kc:StatusPeriod ;
+    rdfs:label "has status period" .
+
+kc:status a owl:ObjectProperty ;
+    rdfs:domain kc:StatusPeriod ; rdfs:range skos:Concept ;
+    rdfs:label "status" ;
+    rdfs:comment "A value from the Claim status scheme (kestrel-codes.ttl)." .
+
+kc:from a owl:DatatypeProperty ;
+    rdfs:domain kc:StatusPeriod ; rdfs:range xsd:date ;
+    rdfs:label "from" ;
+    rdfs:comment "First day the status applied." .
+
+kc:until a owl:DatatypeProperty ;
+    rdfs:domain kc:StatusPeriod ; rdfs:range xsd:date ;
+    rdfs:label "until" ;
+    rdfs:comment "Day the status stopped applying. Absent while the status is current." .
+
+# ---------- Relationships ----------
+
+kc:underPolicy a owl:ObjectProperty ;
+    rdfs:domain kc:Claim ; rdfs:range kc:Policy ; rdfs:label "under policy" .
+
+kc:holder a owl:ObjectProperty ;
+    rdfs:domain kc:Policy ; rdfs:range kc:Member ; rdfs:label "holder" .
+
+kc:requires a owl:ObjectProperty ;
+    rdfs:domain kc:Claim ; rdfs:range kc:RequiredDocument ; rdfs:label "requires" .
+
+kc:received a owl:DatatypeProperty ;
+    rdfs:domain kc:RequiredDocument ; rdfs:range xsd:boolean ; rdfs:label "received" .
+
+# ---------- Dates that mean different things stay different ----------
+
+kc:serviceDate a owl:DatatypeProperty ;
+    rdfs:domain kc:Claim ; rdfs:range xsd:date ;
+    rdfs:label "service date" ;
+    skos:definition "The date the service was provided. Not the date the claim was received or created." .
+
+kc:createdDate a owl:DatatypeProperty ;
+    rdfs:domain kc:Claim ; rdfs:range xsd:date ;
+    rdfs:label "created date" ;
+    skos:definition "The date the claim was created in the claims system." .
+
+kc:amount a owl:DatatypeProperty ;
+    rdfs:domain kc:Claim ; rdfs:range xsd:decimal ; rdfs:label "amount" .
+
+kc:startDate a owl:DatatypeProperty ;
+    rdfs:domain kc:Policy ; rdfs:range xsd:date ; rdfs:label "start date" .
+
+kc:endDate a owl:DatatypeProperty ;
+    rdfs:domain kc:Policy ; rdfs:range xsd:date ; rdfs:label "end date" .
+
+# ---------- Why a value is missing ----------
+
+kc:statedReason a owl:ObjectProperty ;
+    rdfs:range skos:Concept ;
+    rdfs:label "stated reason" ;
+    rdfs:comment "Why a value is missing or invalid. A value from the Stated reason scheme (kestrel-codes.ttl)." .

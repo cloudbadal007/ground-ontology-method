@@ -1,0 +1,43 @@
+@prefix kc:   <https://example.org/kestrel#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+# Code lists live here as SKOS concepts, not as classes.
+# Legacy codes (like 'A') are NOT stored here: translating them is a mapping
+# rule, and it belongs in O (Onboard the data).
+
+kc:ClaimStatus a skos:ConceptScheme ;
+    skos:prefLabel "Claim status" ;
+    skos:definition "Where a claim stands in its lifecycle." .
+
+kc:Pending a skos:Concept ; skos:inScheme kc:ClaimStatus ;
+    skos:prefLabel "Pending" ;
+    skos:definition "The claim has been received and not yet assessed." .
+
+kc:AwaitingDocuments a skos:Concept ; skos:inScheme kc:ClaimStatus ;
+    skos:prefLabel "Awaiting documents" ;
+    skos:definition "The claim cannot be decided until every required document has arrived." .
+
+kc:Approved a skos:Concept ; skos:inScheme kc:ClaimStatus ;
+    skos:prefLabel "Approved" ;
+    skos:definition "A decision has been made to pay the claim." .
+
+kc:Rejected a skos:Concept ; skos:inScheme kc:ClaimStatus ;
+    skos:prefLabel "Rejected" ;
+    skos:definition "A decision has been made not to pay the claim." .
+
+kc:StatedReason a skos:ConceptScheme ;
+    skos:prefLabel "Stated reason" ;
+    skos:definition "Why a value is missing or invalid. Based on the ISO 21090 / HL7 null flavours." ;
+    rdfs:seeAlso <https://terminology.hl7.org/en/CodeSystem-v3-NullFlavor.html> .
+
+kc:NotAsked a skos:Concept ; skos:inScheme kc:StatedReason ;
+    skos:prefLabel "Not asked" ; skos:notation "NASK" .
+kc:AskedButUnknown a skos:Concept ; skos:inScheme kc:StatedReason ;
+    skos:prefLabel "Asked but unknown" ; skos:notation "ASKU" .
+kc:NotApplicable a skos:Concept ; skos:inScheme kc:StatedReason ;
+    skos:prefLabel "Not applicable" ; skos:notation "NA" .
+kc:Invalid a skos:Concept ; skos:inScheme kc:StatedReason ;
+    skos:prefLabel "Invalid" ; skos:notation "INV" .
+kc:NoInformation a skos:Concept ; skos:inScheme kc:StatedReason ;
+    skos:prefLabel "No information" ; skos:notation "NI" .
