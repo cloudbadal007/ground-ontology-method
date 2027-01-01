@@ -104,6 +104,7 @@ LICENSE-DOCS.md                  CC BY 4.0, covers the method and written guide
 guide/                           one detailed chapter per step (added with each article)
   01-gather.md                  G — what it produces, who owns it, done-when
   02-represent.md               R — modelling from the glossary, design tests, done-when
+  03-onboard.md                 O — mapping legacy data, missing values, the CQ suite, done-when
 templates/                       reusable artifacts — decision register, rule catalogue, etc.
 docs/
   images/
@@ -129,6 +130,16 @@ example/
       check_coverage.py         checks every glossary term has a home
       test_represent.py         N — fails if either output drifts from expected
       kestrel-model.png         the model diagram
+    3-onboard/                  O — legacy data mapped into the ontology: the knowledge graph
+      legacy_extract.sql        the legacy extract, including a claim with no created date
+      profile_extract.py        profiling before loading
+      mapping-spec.csv          every mapping rule, with its approver
+      kestrel-onboard.ttl       terms added for missing values and data issues
+      onboard.py                builds the knowledge graph; every fact cites its rule
+      cq_suite.py               the competency questions, run against the graph
+      test_onboard.py           N — fails if any output drifts or a question fails
+      onboard-flow.png          the onboarding flow diagram
+      onboard-flow.svg          the same diagram as an editable SVG
     quickstart/
       legacy.sql                 the legacy database the method starts from
       ontology.ttl               R — the ontology (OWL/RDFS)
@@ -137,7 +148,7 @@ example/
       test_quickstart.py         N — fails if the output drifts from expected
       expected_output.txt        the output test_quickstart.py checks against
 .github/
-  workflows/ci.yml               runs the quickstart, gather and represent examples, and their tests, on every push/PR
+  workflows/ci.yml               runs the quickstart, gather, represent and onboard examples, and their tests, on every push/PR
 ```
 
 ## The six steps, briefly
@@ -166,7 +177,7 @@ title below links out once that part is published.
 1. [The GROUND Ontology Method end to end](https://medium.com/@cloudpankaj/how-to-build-an-enterprise-ontology-end-to-end-introducing-the-ground-ontology-method-5e3b6bbff805?sk=c6cc4cbe685ee0fa24400149adf370e4) · [video](https://youtu.be/s4q91RZLHBw)
 2. [G — Gather the questions](https://medium.com/@cloudpankaj/where-every-ontology-project-really-starts-the-questions-not-the-classes-ef838ae2eb13?sk=fa8475f10a6614fff6cdc92aa66afeb9) (chapter: [guide/01-gather.md](guide/01-gather.md), example: [1-gather](example/kestrel-claims/1-gather/))
 3. [R — Represent the meaning](https://medium.com/@cloudpankaj/design-your-ontology-from-the-business-glossary-not-the-database-schema-889a6e81d8c7?sk=ecfdfd86f04af2d5a1ce374741d73d14) · [video](https://youtu.be/Tgn7LXLvW9k) (chapter: [guide/02-represent.md](guide/02-represent.md), example: [2-represent](example/kestrel-claims/2-represent/))
-4. O — Turning a legacy database into a knowledge graph
+4. O — Turning a legacy database into a knowledge graph (chapter: [guide/03-onboard.md](guide/03-onboard.md), example: [3-onboard](example/kestrel-claims/3-onboard/))
 5. U — Writing business rules your AI agent can't skip
 6. N — How to test an ontology and its rules
 7. D — Connecting your AI agent to the knowledge graph

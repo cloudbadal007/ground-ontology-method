@@ -1,0 +1,12 @@
+id,source,target,rule,approved_by
+M-01,CLM.CLM_NO,Claim IRI id/claim/{CLM_NO},One claim per legacy row; the business key becomes the identifier,Data engineer
+M-02,CLM.SVC_DT,kc:serviceDate,Copied as a date,Data engineer
+M-03,CLM.CRT_DT,kc:createdDate,Copied as a date; if empty record a missing value (No information),Data engineer
+M-04,CLM.CLM_AMT,kc:amount,Copied as a decimal,Data engineer
+M-05,CLM.CLM_STS_CD = 'A' and CRT_DT before 2019-07-01,Status period: Approved,"Approval date was never recorded; the first payment date is used as the earliest evidence of approval",Head of Claims Operations
+M-06,CLM.CLM_STS_CD = 'A' and CRT_DT on or after 2019-07-01,Status period: Awaiting documents,From the created date (claims enter this status when created with documents outstanding),Head of Claims Operations
+M-07,CLM.CLM_STS_CD = 'A' and CRT_DT empty,No status period,"Meaning cannot be determined; record a missing status (No information) and keep 'A' as evidence. Never guess",Head of Claims Operations
+M-08,CLM.CLM_STS_CD = 'P',Status period: Pending,From the created date,Head of Claims Operations
+M-09,CLM.CLM_STS_CD = 'R',Status period: Rejected,Rejection date was never recorded; record the start date as missing (No information),Head of Claims Operations
+M-10,DOC,kc:requires / kc:received,One required document per row; RCVD_FL Y = received,Data engineer
+M-11,PAY on a claim whose status is not Approved,Data issue,"Recorded and referred to the owner, not silently corrected",Head of Claims Operations

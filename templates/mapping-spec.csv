@@ -1,0 +1,2 @@
+id,source,target,rule,approved_by
+M-01,<table.column>,<class / property / IRI pattern>,<transformation; what happens when the value is missing or ambiguous>,<owner of the meaning>

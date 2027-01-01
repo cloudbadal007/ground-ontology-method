@@ -75,3 +75,24 @@ jobs:
 
       - name: Check outputs match the expected files
         run: python test_represent.py
+
+  onboard:
+    name: Run the O (Onboard) examples
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: example/kestrel-claims/3-onboard
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check outputs match and every competency question passes
+        run: python test_onboard.py

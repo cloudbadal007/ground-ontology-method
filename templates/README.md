@@ -31,4 +31,12 @@ A filled-in example for every template is in [`example/kestrel-claims/1-gather`]
 
 A filled-in example is in [`example/kestrel-claims/2-represent`](../example/kestrel-claims/2-represent/).
 
+## O — Onboard the data
+
+| Template | Purpose |
+|---|---|
+| [`mapping-spec.csv`](mapping-spec.csv) | Every mapping rule: source, target, transformation and approver |
+
+A filled-in example is in [`example/kestrel-claims/3-onboard`](../example/kestrel-claims/3-onboard/).
+
 More templates are added with each later step.

@@ -1,0 +1,6 @@
+Claims onboarded:       14
+Status periods built:   13
+Missing values stated:  3
+Data issues referred:   1
+Facts in the graph:     171
+Written to kestrel-kg.ttl

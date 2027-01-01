@@ -1,5 +1,10 @@
 # G — Gather the questions (Kestrel Mutual)
 
+> **New here?** Kestrel Mutual is a fictional insurer with a legacy claims database and an AI agent
+> that wants to auto-approve claims. Each folder in [`example/kestrel-claims`](../) is one step of the
+> [GROUND Ontology Method](../../../GROUND.md), and each runs on its own. To see the whole method in
+> five minutes, start with the [quickstart](../quickstart/).
+
 The four documents a business analyst produces before anyone opens an ontology editor,
 filled in for one decision: **D-01, can this claim be auto-approved?**
 

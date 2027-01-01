@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1430 580" width="1430" height="580" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1430" height="580" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#666"/>
+    </marker>
+  </defs>
+  <text x="30" y="44" font-size="22" font-weight="700" fill="#1a1a1a">Legacy data becomes knowledge only through rules someone approved</text>
+  <text x="30" y="72" font-size="14" fill="#555">Kestrel Mutual claims data · GROUND step O</text>
+
+  <!-- Legacy extract -->
+  <rect x="30" y="110" width="180" height="100" rx="10" fill="#fff" stroke="#888" stroke-width="1.5"/>
+  <text x="120" y="146" text-anchor="middle" font-size="17" font-weight="700" fill="#1a1a1a">Legacy extract</text>
+  <text x="120" y="170" text-anchor="middle" font-size="14" fill="#555">CLM, PAY and DOC</text>
+  <text x="120" y="190" text-anchor="middle" font-size="14" fill="#555">tables</text>
+
+  <!-- Profiling -->
+  <rect x="260" y="110" width="240" height="100" rx="10" fill="#fff" stroke="#888" stroke-width="1.5"/>
+  <text x="380" y="146" text-anchor="middle" font-size="17" font-weight="700" fill="#1a1a1a">Profiling</text>
+  <text x="380" y="170" text-anchor="middle" font-size="14" fill="#555">finds a claim with no created date</text>
+  <text x="380" y="190" text-anchor="middle" font-size="14" fill="#555">and a paid claim marked Pending</text>
+
+  <!-- Mapping spec -->
+  <rect x="550" y="110" width="340" height="100" rx="10" fill="#fff" stroke="#888" stroke-width="1.5"/>
+  <text x="720" y="146" text-anchor="middle" font-size="17" font-weight="700" fill="#1a1a1a">Mapping spec</text>
+  <text x="720" y="170" text-anchor="middle" font-size="14" fill="#555">rules M-01 to M-11,</text>
+  <text x="720" y="190" text-anchor="middle" font-size="14" fill="#555">each with an approver</text>
+
+  <!-- Outcome: translated value -->
+  <rect x="610" y="246" width="280" height="88" rx="10" fill="#fff" stroke="#888" stroke-width="1.5"/>
+  <text x="750" y="273" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Translated value</text>
+  <text x="750" y="296" text-anchor="middle" font-size="14" fill="#555">'A' + created on or after 1 July 2019</text>
+  <text x="750" y="316" text-anchor="middle" font-size="14" fill="#555">→ Awaiting documents</text>
+
+  <!-- Outcome: missing value -->
+  <rect x="610" y="354" width="280" height="88" rx="10" fill="#fff" stroke="#888" stroke-width="1.5"/>
+  <text x="750" y="381" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Missing value + stated reason</text>
+  <text x="750" y="404" text-anchor="middle" font-size="14" fill="#555">C-0301: No information,</text>
+  <text x="750" y="424" text-anchor="middle" font-size="14" fill="#555">legacy 'A' kept as evidence</text>
+
+  <!-- Outcome: data issue -->
+  <rect x="610" y="462" width="280" height="88" rx="10" fill="#fff" stroke="#888" stroke-width="1.5"/>
+  <text x="750" y="499" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Data issue → referred to owner</text>
+  <text x="750" y="523" text-anchor="middle" font-size="14" fill="#555">C-0204: paid but Pending</text>
+
+  <!-- Knowledge graph -->
+  <rect x="950" y="110" width="170" height="440" rx="10" fill="#eef4fb" stroke="#2f6db5" stroke-width="2"/>
+  <text x="1035" y="326" text-anchor="middle" font-size="17" font-weight="700" fill="#1a1a1a">Knowledge graph</text>
+  <text x="1035" y="350" text-anchor="middle" font-size="14" fill="#555">ontology + data</text>
+
+  <!-- Competency question suite -->
+  <rect x="1170" y="110" width="230" height="100" rx="10" fill="#fff" stroke="#888" stroke-width="1.5"/>
+  <text x="1285" y="146" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">Competency question suite</text>
+  <text x="1285" y="170" text-anchor="middle" font-size="14" fill="#555">6 of 6 pass;</text>
+  <text x="1285" y="190" text-anchor="middle" font-size="14" fill="#555">a regression contract in CI</text>
+
+  <!-- Connectors -->
+  <g stroke="#666" stroke-width="1.5" fill="none">
+    <path d="M210 160 H258" marker-end="url(#a)"/>
+    <path d="M500 160 H548" marker-end="url(#a)"/>
+    <path d="M580 210 V506 H608" marker-end="url(#a)"/>
+    <path d="M580 290 H608" marker-end="url(#a)"/>
+    <path d="M580 398 H608" marker-end="url(#a)"/>
+    <path d="M890 290 H948" marker-end="url(#a)"/>
+    <path d="M890 398 H948" marker-end="url(#a)"/>
+    <path d="M890 506 H948" marker-end="url(#a)"/>
+    <path d="M1120 160 H1168" marker-end="url(#a)"/>
+  </g>
+</svg>

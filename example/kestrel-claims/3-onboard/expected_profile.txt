@@ -1,0 +1,5 @@
+Profiling 14 legacy claims before onboarding:
+
+  Claims with no created date: C-0301 (status 'A')
+  Paid claims whose status is not 'A': C-0204 (status 'P')
+  Status codes not in the code table: none

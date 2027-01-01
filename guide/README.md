@@ -10,6 +10,7 @@ Chapters are added as each part of the
 |---|---|
 | [01-gather.md](01-gather.md) | G — Gather the questions |
 | [02-represent.md](02-represent.md) | R — Represent the meaning |
+| [03-onboard.md](03-onboard.md) | O — Onboard the data |
 
 Each chapter covers one step: purpose, what it produces, activities, roles,
 where AI helps, and when it is done, with templates in

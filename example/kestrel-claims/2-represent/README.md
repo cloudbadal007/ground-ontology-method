@@ -1,5 +1,13 @@
 # R — Represent the meaning (Kestrel Mutual)
 
+> **New here?** Kestrel Mutual is a fictional insurer with a legacy claims database and an AI agent
+> that wants to auto-approve claims. Each folder in [`example/kestrel-claims`](../) is one step of the
+> [GROUND Ontology Method](../../../GROUND.md), and each runs on its own. To see the whole method in
+> five minutes, start with the [quickstart](../quickstart/).
+>
+> The step before this one, [G](../1-gather/), found that the legacy status code `A` means *Approved* on claims created
+> before July 2019 and *Awaiting documents* after it, and agreed a glossary of what every term means.
+
 The ontology built from the glossary agreed in [G](../1-gather/), not from the legacy tables.
 
 ![Kestrel claims ontology](kestrel-model.png)

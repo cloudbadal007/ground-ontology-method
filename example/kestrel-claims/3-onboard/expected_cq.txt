@@ -1,0 +1,14 @@
+PASS  CQ-04    What is the status of C-1001, in business terms?
+        -> Awaiting documents
+PASS  CQ-04    What is the status of C-0104, in business terms?
+        -> Approved
+PASS  CQ-05    Which required documents are outstanding for C-1002?
+        -> Specialist report
+PASS  R-test   Which claims were awaiting documents on 30 June 2024?
+        -> C-0201, C-0202, C-0203
+PASS  O-check  Which claims have no known status, and why?
+        -> C-0301: No information (legacy code 'A')
+PASS  O-check  Which claims carry a data issue for the owner to resolve?
+        -> C-0204: paid, but legacy status 'P'
+
+6 of 6 questions answered as expected.
